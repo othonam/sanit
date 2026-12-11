@@ -1,5 +1,7 @@
 # Sanit
 
+[![skills.sh](https://skills.sh/b/othonam/sanit)](https://skills.sh/othonam/sanit)
+
 The security vocabulary for coding agents. Sanit is one Agent Skill with
 playbooks for ordinary feature work, eight commands for focused follow-up,
 and local detection.
