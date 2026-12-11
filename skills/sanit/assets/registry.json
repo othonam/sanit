@@ -1,0 +1,1728 @@
+{
+  "schema_version": 2,
+  "controls": [
+    {
+      "id": "SANIT-AUTHZ-001",
+      "domain": "authorization",
+      "document": "references/controls/SANIT-AUTHZ-001.md",
+      "sources": [
+        {
+          "url": "https://cwe.mitre.org/data/definitions/862.html",
+          "version": "5.0",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/639.html",
+          "version": "5.0",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/863.html",
+          "version": "5.0",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/266.html",
+          "version": "5.0",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "cwes": [
+        "CWE-862",
+        "CWE-639",
+        "CWE-863",
+        "CWE-266"
+      ]
+    },
+    {
+      "id": "SANIT-SQL-001",
+      "domain": "sql",
+      "document": "references/controls/SANIT-SQL-001.md",
+      "sources": [
+        {
+          "url": "https://cwe.mitre.org/data/definitions/89.html",
+          "version": "5.0",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "cwes": [
+        "CWE-89"
+      ]
+    },
+    {
+      "id": "SANIT-SHELL-001",
+      "domain": "shell",
+      "document": "references/controls/SANIT-SHELL-001.md",
+      "cwes": [
+        "CWE-78",
+        "CWE-77",
+        "CWE-88"
+      ],
+      "sources": [
+        {
+          "url": "https://cwe.mitre.org/data/definitions/78.html",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/77.html",
+          "version": "5.0",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/88.html",
+          "version": "5.0",
+          "retrieved": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "SANIT-DESER-001",
+      "domain": "deserialization",
+      "document": "references/controls/SANIT-DESER-001.md",
+      "cwes": [
+        "CWE-502"
+      ],
+      "sources": [
+        {
+          "url": "https://cwe.mitre.org/data/definitions/502.html",
+          "retrieved": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "SANIT-TLS-001",
+      "domain": "tls",
+      "document": "references/controls/SANIT-TLS-001.md",
+      "cwes": [
+        "CWE-295",
+        "CWE-319"
+      ],
+      "sources": [
+        {
+          "url": "https://cwe.mitre.org/data/definitions/295.html",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/319.html",
+          "version": "5.0",
+          "retrieved": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "SANIT-CRYPTO-001",
+      "domain": "cryptography",
+      "document": "references/controls/SANIT-CRYPTO-001.md",
+      "cwes": [
+        "CWE-328",
+        "CWE-326",
+        "CWE-327",
+        "CWE-338"
+      ],
+      "sources": [
+        {
+          "url": "https://cwe.mitre.org/data/definitions/328.html",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/326.html",
+          "version": "5.0",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/327.html",
+          "version": "5.0",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/338.html",
+          "version": "5.0",
+          "retrieved": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "SANIT-SECRET-001",
+      "domain": "secrets",
+      "document": "references/controls/SANIT-SECRET-001.md",
+      "cwes": [
+        "CWE-798",
+        "CWE-321"
+      ],
+      "sources": [
+        {
+          "url": "https://cwe.mitre.org/data/definitions/798.html",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/321.html",
+          "version": "5.0",
+          "retrieved": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "SANIT-HTML-001",
+      "domain": "output-encoding",
+      "document": "references/controls/SANIT-HTML-001.md",
+      "cwes": [
+        "CWE-79"
+      ],
+      "sources": [
+        {
+          "url": "https://cwe.mitre.org/data/definitions/79.html",
+          "retrieved": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "SANIT-PATH-001",
+      "domain": "file-handling",
+      "document": "references/controls/SANIT-PATH-001.md",
+      "cwes": [
+        "CWE-22"
+      ],
+      "sources": [
+        {
+          "url": "https://cwe.mitre.org/data/definitions/22.html",
+          "retrieved": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "SANIT-MEM-001",
+      "domain": "memory-safety",
+      "document": "references/controls/SANIT-MEM-001.md",
+      "cwes": [
+        "CWE-125",
+        "CWE-787",
+        "CWE-416",
+        "CWE-476",
+        "CWE-415",
+        "CWE-401"
+      ],
+      "sources": [
+        {
+          "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+          "version": "N1570",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "url": "https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/n4659.pdf",
+          "version": "N4659",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/rust-lang/rust/1.91.0/library/core/src/slice/raw.rs",
+          "version": "1.91.0",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/125.html",
+          "version": "5.0",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/787.html",
+          "version": "5.0",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/416.html",
+          "version": "5.0",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/476.html",
+          "version": "5.0",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/415.html",
+          "version": "5.0",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/401.html",
+          "version": "5.0",
+          "retrieved": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "SANIT-INT-001",
+      "domain": "integer-safety",
+      "document": "references/controls/SANIT-INT-001.md",
+      "cwes": [
+        "CWE-190",
+        "CWE-191"
+      ],
+      "sources": [
+        {
+          "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+          "version": "N1570",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "url": "https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/n4659.pdf",
+          "version": "N4659",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/190.html",
+          "version": "5.0",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/191.html",
+          "version": "5.0",
+          "retrieved": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "SANIT-FILE-001",
+      "domain": "file-handling",
+      "document": "references/controls/SANIT-FILE-001.md",
+      "cwes": [
+        "CWE-434"
+      ],
+      "sources": [
+        {
+          "url": "https://datatracker.ietf.org/doc/html/rfc7578",
+          "retrieved": "2026-12-07",
+          "version": "RFC 7578"
+        },
+        {
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/434.html",
+          "retrieved": "2026-12-07",
+          "version": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "SANIT-LIMIT-001",
+      "domain": "resource-exhaustion",
+      "document": "references/controls/SANIT-LIMIT-001.md",
+      "cwes": [
+        "CWE-770",
+        "CWE-835",
+        "CWE-1333"
+      ],
+      "sources": [
+        {
+          "url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-15.5.14",
+          "retrieved": "2026-12-07",
+          "version": "RFC 9110"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/770.html",
+          "retrieved": "2026-12-07",
+          "version": "5.0"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/835.html",
+          "version": "5.0",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/1333.html",
+          "version": "5.0",
+          "retrieved": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "SANIT-SESSION-001",
+      "domain": "session-lifecycle",
+      "document": "references/controls/SANIT-SESSION-001.md",
+      "cwes": [
+        "CWE-1463",
+        "CWE-1464",
+        "CWE-384",
+        "CWE-1004",
+        "CWE-614"
+      ],
+      "sources": [
+        {
+          "url": "https://pages.nist.gov/800-63-4/sp800-63b/session/",
+          "retrieved": "2026-12-08",
+          "version": "SP 800-63B-4"
+        },
+        {
+          "url": "https://www.rfc-editor.org/rfc/rfc6265.html#section-4.1.2",
+          "retrieved": "2026-12-08",
+          "version": "RFC 6265"
+        },
+        {
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/1463.html",
+          "version": "5.0",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/1464.html",
+          "retrieved": "2026-12-08",
+          "version": "5.0"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/384.html",
+          "retrieved": "2026-12-08",
+          "version": "5.0"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/1004.html",
+          "version": "5.0",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/614.html",
+          "version": "5.0",
+          "retrieved": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "SANIT-CSRF-001",
+      "domain": "csrf",
+      "document": "references/controls/SANIT-CSRF-001.md",
+      "cwes": [
+        "CWE-352"
+      ],
+      "sources": [
+        {
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/352.html",
+          "retrieved": "2026-12-08",
+          "version": "5.0"
+        },
+        {
+          "url": "https://fetch.spec.whatwg.org/#cors-safelisted-method",
+          "retrieved": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "SANIT-LOG-001",
+      "domain": "sensitive-data-logging",
+      "document": "references/controls/SANIT-LOG-001.md",
+      "cwes": [
+        "CWE-117",
+        "CWE-532"
+      ],
+      "sources": [
+        {
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/117.html",
+          "retrieved": "2026-12-08",
+          "version": "5.0"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/532.html",
+          "retrieved": "2026-12-08",
+          "version": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "SANIT-ERR-001",
+      "domain": "error-handling",
+      "document": "references/controls/SANIT-ERR-001.md",
+      "cwes": [
+        "CWE-209",
+        "CWE-248"
+      ],
+      "sources": [
+        {
+          "url": "https://www.rfc-editor.org/rfc/rfc9457.html#section-5",
+          "retrieved": "2026-12-08",
+          "version": "RFC 9457"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/209.html",
+          "retrieved": "2026-12-08",
+          "version": "5.0"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/248.html",
+          "version": "5.0",
+          "retrieved": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "SANIT-INPUT-001",
+      "domain": "input-validation",
+      "document": "references/controls/SANIT-INPUT-001.md",
+      "sources": [
+        {
+          "url": "https://www.rfc-editor.org/rfc/rfc8259.html#section-4",
+          "retrieved": "2026-12-08",
+          "version": "RFC 8259"
+        },
+        {
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/1287.html",
+          "version": "5.0",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/1286.html",
+          "version": "5.0",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "cwes": [
+        "CWE-1287",
+        "CWE-1286"
+      ]
+    },
+    {
+      "id": "SANIT-DEP-001",
+      "domain": "supply-chain",
+      "document": "references/controls/SANIT-DEP-001.md",
+      "cwes": [
+        "CWE-494",
+        "CWE-1395",
+        "CWE-1104"
+      ],
+      "sources": [
+        {
+          "url": "https://csrc.nist.gov/pubs/sp/800/218/final",
+          "retrieved": "2026-12-08",
+          "version": "1.1"
+        },
+        {
+          "url": "https://slsa.dev/spec/v1.1/verifying-artifacts",
+          "retrieved": "2026-12-08",
+          "version": "1.1"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/494.html",
+          "retrieved": "2026-12-08",
+          "version": "5.0"
+        },
+        {
+          "url": "https://github.com/pypa/pip-audit",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "url": "https://docs.npmjs.com/cli/v11/commands/npm-audit",
+          "retrieved": "2026-12-09",
+          "version": "11.21.3"
+        },
+        {
+          "url": "https://pnpm.io/cli/audit",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "url": "https://yarnpkg.com/cli/npm/audit",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "url": "https://go.dev/doc/tutorial/govulncheck",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "url": "https://pkg.go.dev/golang.org/x/vuln/cmd/govulncheck",
+          "retrieved": "2026-12-09",
+          "version": "1.10.0"
+        },
+        {
+          "url": "https://github.com/rustsec/rustsec/tree/main/cargo-audit",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-list-package",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "url": "https://getcomposer.org/doc/03-cli.md#audit",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "url": "https://github.com/rubysec/bundler-audit",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "url": "https://jeremylong.github.io/DependencyCheck/dependency-check-cli/index.html",
+          "retrieved": "2026-12-09",
+          "version": "12.1.0"
+        },
+        {
+          "url": "https://jeremylong.github.io/DependencyCheck/dependency-check-maven/index.html",
+          "retrieved": "2026-12-09",
+          "version": "12.1.0"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/1395.html",
+          "version": "5.0",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/1104.html",
+          "version": "5.0",
+          "retrieved": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "SANIT-AUTHN-001",
+      "domain": "authentication",
+      "document": "references/controls/SANIT-AUTHN-001.md",
+      "cwes": [
+        "CWE-306",
+        "CWE-307",
+        "CWE-288",
+        "CWE-640",
+        "CWE-916"
+      ],
+      "sources": [
+        {
+          "url": "https://pages.nist.gov/800-63-4/sp800-63b/authenticators/",
+          "retrieved": "2026-12-08",
+          "version": "SP 800-63B-4"
+        },
+        {
+          "url": "https://pages.nist.gov/800-63-4/sp800-63b/events/",
+          "retrieved": "2026-12-08",
+          "version": "SP 800-63B-4"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/306.html",
+          "retrieved": "2026-12-08",
+          "version": "5.0"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/307.html",
+          "retrieved": "2026-12-08",
+          "version": "5.0"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/288.html",
+          "retrieved": "2026-12-08",
+          "version": "5.0"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/640.html",
+          "retrieved": "2026-12-08",
+          "version": "5.0"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/916.html",
+          "version": "5.0",
+          "retrieved": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "SANIT-TOKEN-001",
+      "domain": "token-lifecycle",
+      "document": "references/controls/SANIT-TOKEN-001.md",
+      "cwes": [
+        "CWE-347"
+      ],
+      "sources": [
+        {
+          "url": "https://www.rfc-editor.org/rfc/rfc8725.html#section-3",
+          "retrieved": "2026-12-08",
+          "version": "RFC 8725"
+        },
+        {
+          "url": "https://www.rfc-editor.org/rfc/rfc9068.html#section-4",
+          "retrieved": "2026-12-08",
+          "version": "RFC 9068"
+        },
+        {
+          "url": "https://www.rfc-editor.org/rfc/rfc9700.html#section-2.2.2",
+          "retrieved": "2026-12-08",
+          "version": "RFC 9700"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/347.html",
+          "retrieved": "2026-12-08",
+          "version": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "SANIT-FED-001",
+      "domain": "federation",
+      "document": "references/controls/SANIT-FED-001.md",
+      "cwes": [
+        "CWE-352",
+        "CWE-346"
+      ],
+      "sources": [
+        {
+          "url": "https://www.rfc-editor.org/rfc/rfc9700.html#section-2.1",
+          "retrieved": "2026-12-08",
+          "version": "RFC 9700"
+        },
+        {
+          "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+          "retrieved": "2026-12-08",
+          "version": "1.0 errata set 2"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/352.html",
+          "retrieved": "2026-12-08",
+          "version": "5.0"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/346.html",
+          "retrieved": "2026-12-08",
+          "version": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "SANIT-NET-001",
+      "domain": "network",
+      "document": "references/controls/SANIT-NET-001.md",
+      "cwes": [
+        "CWE-918"
+      ],
+      "sources": [
+        {
+          "url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-15.4",
+          "retrieved": "2026-12-08",
+          "version": "RFC 9110"
+        },
+        {
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/918.html",
+          "retrieved": "2026-12-08",
+          "version": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "SANIT-API-001",
+      "domain": "api-security",
+      "document": "references/controls/SANIT-API-001.md",
+      "cwes": [
+        "CWE-347",
+        "CWE-354",
+        "CWE-294"
+      ],
+      "sources": [
+        {
+          "url": "https://docs.stripe.com/webhooks",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "url": "https://docs.stripe.com/api/events/object?api-version=2025-09-30.clover",
+          "retrieved": "2026-12-08",
+          "version": "2025-09-30.clover"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/347.html",
+          "retrieved": "2026-12-08",
+          "version": "5.0"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/354.html",
+          "retrieved": "2026-12-08",
+          "version": "5.0"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/294.html",
+          "version": "5.0",
+          "retrieved": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "SANIT-TXN-001",
+      "domain": "concurrency",
+      "document": "references/controls/SANIT-TXN-001.md",
+      "cwes": [
+        "CWE-367",
+        "CWE-362"
+      ],
+      "sources": [
+        {
+          "url": "https://www.postgresql.org/docs/18/transaction-iso.html",
+          "retrieved": "2026-12-08",
+          "version": "18"
+        },
+        {
+          "url": "https://www.postgresql.org/docs/18/mvcc-serialization-failure-handling.html",
+          "retrieved": "2026-12-08",
+          "version": "18"
+        },
+        {
+          "url": "https://www.rabbitmq.com/docs/4.2/confirms",
+          "retrieved": "2026-12-08",
+          "version": "4.2"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/367.html",
+          "retrieved": "2026-12-08",
+          "version": "5.0"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/362.html",
+          "version": "5.0",
+          "retrieved": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "SANIT-BIZ-001",
+      "domain": "business-logic",
+      "document": "references/controls/SANIT-BIZ-001.md",
+      "cwes": [
+        "CWE-841"
+      ],
+      "sources": [
+        {
+          "url": "https://docs.stripe.com/api/idempotent_requests?api-version=2025-09-30.clover",
+          "retrieved": "2026-12-08",
+          "version": "2025-09-30.clover"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/841.html",
+          "retrieved": "2026-12-08",
+          "version": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "SANIT-TOOL-001",
+      "domain": "ai-tool-security",
+      "document": "references/controls/SANIT-TOOL-001.md",
+      "cwes": [
+        "CWE-250"
+      ],
+      "sources": [
+        {
+          "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+          "retrieved": "2026-12-08",
+          "version": "2026-07-28"
+        },
+        {
+          "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+          "retrieved": "2026-12-08",
+          "version": "2026-07-28"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/250.html",
+          "retrieved": "2026-12-08",
+          "version": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "SANIT-CODE-001",
+      "domain": "code-injection",
+      "document": "references/controls/SANIT-CODE-001.md",
+      "cwes": [
+        "CWE-94",
+        "CWE-95",
+        "CWE-1336"
+      ],
+      "sources": [
+        {
+          "url": "https://cwe.mitre.org/data/definitions/94.html",
+          "version": "5.0",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/95.html",
+          "version": "5.0",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/1336.html",
+          "version": "5.0",
+          "retrieved": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "SANIT-REDIRECT-001",
+      "domain": "redirects",
+      "document": "references/controls/SANIT-REDIRECT-001.md",
+      "cwes": [
+        "CWE-601"
+      ],
+      "sources": [
+        {
+          "url": "https://cwe.mitre.org/data/definitions/601.html",
+          "version": "5.0",
+          "retrieved": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "SANIT-XML-001",
+      "domain": "xml-processing",
+      "document": "references/controls/SANIT-XML-001.md",
+      "cwes": [
+        "CWE-611",
+        "CWE-91"
+      ],
+      "sources": [
+        {
+          "url": "https://cwe.mitre.org/data/definitions/611.html",
+          "version": "5.0",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/91.html",
+          "version": "5.0",
+          "retrieved": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "SANIT-QUERY-001",
+      "domain": "query-injection",
+      "document": "references/controls/SANIT-QUERY-001.md",
+      "cwes": [
+        "CWE-943",
+        "CWE-90"
+      ],
+      "sources": [
+        {
+          "url": "https://cwe.mitre.org/data/definitions/943.html",
+          "version": "5.0",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/90.html",
+          "version": "5.0",
+          "retrieved": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "SANIT-BIND-001",
+      "domain": "object-binding",
+      "document": "references/controls/SANIT-BIND-001.md",
+      "cwes": [
+        "CWE-915",
+        "CWE-1321"
+      ],
+      "sources": [
+        {
+          "url": "https://cwe.mitre.org/data/definitions/915.html",
+          "version": "5.0",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "url": "https://cwe.mitre.org/data/definitions/1321.html",
+          "version": "5.0",
+          "retrieved": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "SANIT-DATA-001",
+      "domain": "data-protection",
+      "document": "references/controls/SANIT-DATA-001.md",
+      "cwes": [
+        "CWE-312"
+      ],
+      "sources": [
+        {
+          "url": "https://cwe.mitre.org/data/definitions/312.html",
+          "version": "5.0",
+          "retrieved": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "playbooks": [
+    {
+      "id": "protected-delete",
+      "aliases": [
+        "delete-resource"
+      ],
+      "controls": [
+        "SANIT-AUTHZ-001"
+      ],
+      "document": "references/playbooks/protected-delete.md"
+    },
+    {
+      "id": "database-search",
+      "aliases": [
+        "search-by-title"
+      ],
+      "controls": [
+        "SANIT-SQL-001",
+        "SANIT-AUTHZ-001"
+      ],
+      "document": "references/playbooks/database-search.md"
+    },
+    {
+      "id": "memory-ffi",
+      "controls": [
+        "SANIT-MEM-001",
+        "SANIT-INT-001"
+      ],
+      "document": "references/playbooks/memory-ffi.md"
+    },
+    {
+      "id": "file-transfer",
+      "aliases": [
+        "file-upload",
+        "file-download"
+      ],
+      "controls": [
+        "SANIT-FILE-001",
+        "SANIT-LIMIT-001",
+        "SANIT-AUTHZ-001",
+        "SANIT-PATH-001"
+      ],
+      "document": "references/playbooks/file-transfer.md"
+    },
+    {
+      "id": "session-lifecycle",
+      "aliases": [
+        "session",
+        "logout"
+      ],
+      "controls": [
+        "SANIT-SESSION-001",
+        "SANIT-CSRF-001"
+      ],
+      "document": "references/playbooks/session-lifecycle.md"
+    },
+    {
+      "id": "logging",
+      "controls": [
+        "SANIT-LOG-001",
+        "SANIT-ERR-001"
+      ],
+      "document": "references/playbooks/logging.md"
+    },
+    {
+      "id": "dependency-changes",
+      "controls": [
+        "SANIT-DEP-001"
+      ],
+      "document": "references/playbooks/dependency-changes.md"
+    },
+    {
+      "id": "browser-rendering",
+      "controls": [
+        "SANIT-HTML-001",
+        "SANIT-INPUT-001"
+      ],
+      "document": "references/playbooks/browser-rendering.md"
+    },
+    {
+      "id": "crypto-secrets",
+      "controls": [
+        "SANIT-CRYPTO-001",
+        "SANIT-SECRET-001",
+        "SANIT-LOG-001"
+      ],
+      "document": "references/playbooks/crypto-secrets.md"
+    },
+    {
+      "id": "input-validation",
+      "controls": [
+        "SANIT-INPUT-001",
+        "SANIT-LIMIT-001",
+        "SANIT-ERR-001"
+      ],
+      "document": "references/playbooks/input-validation.md"
+    },
+    {
+      "id": "error-handling",
+      "controls": [
+        "SANIT-ERR-001",
+        "SANIT-LOG-001"
+      ],
+      "document": "references/playbooks/error-handling.md"
+    },
+    {
+      "id": "login",
+      "controls": [
+        "SANIT-AUTHN-001",
+        "SANIT-SESSION-001",
+        "SANIT-CSRF-001"
+      ],
+      "document": "references/playbooks/login.md"
+    },
+    {
+      "id": "signup",
+      "controls": [
+        "SANIT-AUTHN-001",
+        "SANIT-AUTHZ-001",
+        "SANIT-CSRF-001"
+      ],
+      "document": "references/playbooks/signup.md"
+    },
+    {
+      "id": "recovery",
+      "controls": [
+        "SANIT-AUTHN-001",
+        "SANIT-SESSION-001",
+        "SANIT-TOKEN-001",
+        "SANIT-CSRF-001"
+      ],
+      "document": "references/playbooks/recovery.md"
+    },
+    {
+      "id": "mfa",
+      "controls": [
+        "SANIT-AUTHN-001",
+        "SANIT-SESSION-001",
+        "SANIT-CSRF-001"
+      ],
+      "document": "references/playbooks/mfa.md",
+      "aliases": [
+        "passkeys"
+      ]
+    },
+    {
+      "id": "oauth-oidc",
+      "controls": [
+        "SANIT-FED-001",
+        "SANIT-TOKEN-001",
+        "SANIT-SESSION-001",
+        "SANIT-AUTHZ-001"
+      ],
+      "document": "references/playbooks/oauth-oidc.md",
+      "aliases": [
+        "oauth",
+        "oidc"
+      ]
+    },
+    {
+      "id": "jwt",
+      "controls": [
+        "SANIT-TOKEN-001",
+        "SANIT-AUTHZ-001"
+      ],
+      "document": "references/playbooks/jwt.md"
+    },
+    {
+      "id": "protected-crud",
+      "controls": [
+        "SANIT-AUTHZ-001",
+        "SANIT-CSRF-001",
+        "SANIT-SQL-001"
+      ],
+      "document": "references/playbooks/protected-crud.md"
+    },
+    {
+      "id": "multi-tenancy",
+      "controls": [
+        "SANIT-AUTHZ-001"
+      ],
+      "document": "references/playbooks/multi-tenancy.md"
+    },
+    {
+      "id": "external-url-webhook",
+      "controls": [
+        "SANIT-NET-001",
+        "SANIT-TLS-001",
+        "SANIT-API-001",
+        "SANIT-TXN-001",
+        "SANIT-LIMIT-001"
+      ],
+      "document": "references/playbooks/external-url-webhook.md",
+      "aliases": [
+        "external-url",
+        "webhook"
+      ]
+    },
+    {
+      "id": "payments-idempotency",
+      "controls": [
+        "SANIT-BIZ-001",
+        "SANIT-TXN-001",
+        "SANIT-AUTHZ-001",
+        "SANIT-API-001"
+      ],
+      "document": "references/playbooks/payments-idempotency.md"
+    },
+    {
+      "id": "worker-jobs",
+      "controls": [
+        "SANIT-AUTHZ-001",
+        "SANIT-DESER-001",
+        "SANIT-TXN-001",
+        "SANIT-LIMIT-001"
+      ],
+      "document": "references/playbooks/worker-jobs.md"
+    },
+    {
+      "id": "concurrency",
+      "controls": [
+        "SANIT-TXN-001",
+        "SANIT-BIZ-001",
+        "SANIT-AUTHZ-001"
+      ],
+      "document": "references/playbooks/concurrency.md"
+    },
+    {
+      "id": "agent-mcp-tools",
+      "controls": [
+        "SANIT-TOOL-001",
+        "SANIT-AUTHZ-001",
+        "SANIT-LIMIT-001",
+        "SANIT-NET-001"
+      ],
+      "document": "references/playbooks/agent-mcp-tools.md",
+      "aliases": [
+        "agent-tool",
+        "mcp-tool"
+      ]
+    },
+    {
+      "id": "external-commands",
+      "aliases": [
+        "run-command",
+        "shell-command"
+      ],
+      "controls": [
+        "SANIT-SHELL-001",
+        "SANIT-PATH-001",
+        "SANIT-LIMIT-001",
+        "SANIT-LOG-001"
+      ],
+      "document": "references/playbooks/external-commands.md"
+    },
+    {
+      "id": "dynamic-code-templates",
+      "aliases": [
+        "templates",
+        "eval"
+      ],
+      "controls": [
+        "SANIT-CODE-001",
+        "SANIT-HTML-001",
+        "SANIT-INPUT-001"
+      ],
+      "document": "references/playbooks/dynamic-code-templates.md"
+    },
+    {
+      "id": "redirects",
+      "aliases": [
+        "redirect",
+        "return-url"
+      ],
+      "controls": [
+        "SANIT-REDIRECT-001",
+        "SANIT-FED-001"
+      ],
+      "document": "references/playbooks/redirects.md"
+    },
+    {
+      "id": "xml-documents",
+      "aliases": [
+        "xml",
+        "xxe"
+      ],
+      "controls": [
+        "SANIT-XML-001",
+        "SANIT-LIMIT-001",
+        "SANIT-FILE-001"
+      ],
+      "document": "references/playbooks/xml-documents.md"
+    },
+    {
+      "id": "directory-and-document-queries",
+      "aliases": [
+        "ldap-query",
+        "nosql-query"
+      ],
+      "controls": [
+        "SANIT-QUERY-001",
+        "SANIT-AUTHZ-001"
+      ],
+      "document": "references/playbooks/directory-and-document-queries.md"
+    },
+    {
+      "id": "roles-and-permissions",
+      "aliases": [
+        "roles",
+        "admin-action"
+      ],
+      "controls": [
+        "SANIT-AUTHZ-001",
+        "SANIT-SESSION-001",
+        "SANIT-LOG-001",
+        "SANIT-CSRF-001"
+      ],
+      "document": "references/playbooks/roles-and-permissions.md"
+    },
+    {
+      "id": "partial-updates",
+      "aliases": [
+        "patch-update",
+        "merge-objects"
+      ],
+      "controls": [
+        "SANIT-BIND-001",
+        "SANIT-AUTHZ-001",
+        "SANIT-INPUT-001"
+      ],
+      "document": "references/playbooks/partial-updates.md"
+    },
+    {
+      "id": "sensitive-data-storage",
+      "aliases": [
+        "store-sensitive-data",
+        "data-at-rest"
+      ],
+      "controls": [
+        "SANIT-DATA-001",
+        "SANIT-CRYPTO-001",
+        "SANIT-SECRET-001",
+        "SANIT-LOG-001"
+      ],
+      "document": "references/playbooks/sensitive-data-storage.md"
+    }
+  ],
+  "rules": [
+    {
+      "id": "SANIT-RULE-AUTHZ-001",
+      "revision": 1,
+      "domain": "authorization",
+      "engine": "manual",
+      "languages": [
+        "any"
+      ],
+      "controls": [
+        "SANIT-AUTHZ-001"
+      ],
+      "cwes": [
+        "CWE-862"
+      ],
+      "confidence": "low",
+      "summary": "Review authorization and termination after denial manually.",
+      "investigation": "Trace denial through the protected operation and its callers.",
+      "verification": "Verify a denied actor leaves protected state unchanged.",
+      "impact": "Impact depends on the resource and authorized actions.",
+      "document": "references/controls/SANIT-AUTHZ-001.md",
+      "applicability": "Any reviewed resource boundary where project authorization policy is available.",
+      "limitations": [
+        "Syntax alone cannot establish project policy or that a protected operation is unreachable after denial."
+      ],
+      "fixtures": []
+    },
+    {
+      "id": "SANIT-RULE-SECRET-002",
+      "revision": 1,
+      "domain": "secrets",
+      "engine": "manual",
+      "languages": [
+        "dotenv-template"
+      ],
+      "controls": [
+        "SANIT-SECRET-001"
+      ],
+      "cwes": [
+        "CWE-798"
+      ],
+      "confidence": "low",
+      "summary": "A dotenv template assigns a credential-like literal to a credential-like name.",
+      "investigation": "Verify the assignment's purpose without copying its value into findings, logs or reports.",
+      "verification": "Confirm the template uses an inert placeholder and check that output contains only the location.",
+      "impact": "Impact depends on whether the value grants access and its allowed scope.",
+      "document": "references/controls/SANIT-SECRET-001.md",
+      "applicability": "UTF-8 files named .env.example, .env.sample, .env.template or .env.dist within the selected scope.",
+      "limitations": [
+        "Covers simple single-line assignments of 12 to 256 ASCII value characters. Interpolation, escapes, inline comments, multiline syntax and lines over 512 characters are outside this check.",
+        "The heuristic neither verifies credentials nor scans private .env files."
+      ],
+      "fixtures": []
+    },
+    {
+      "id": "SANIT-RULE-CODE-001",
+      "revision": 1,
+      "domain": "code-injection",
+      "engine": "manual",
+      "languages": [
+        "any"
+      ],
+      "controls": [
+        "SANIT-CODE-001"
+      ],
+      "cwes": [
+        "CWE-94",
+        "CWE-95"
+      ],
+      "confidence": "low",
+      "applicability": "Any reviewed code path where an external value can reach an interpreter's code-evaluation facility, template engine or reflective name lookup.",
+      "limitations": [
+        "Syntax alone cannot show that a value is external, that the evaluator accepts its syntax, or that a sandbox or grammar restriction holds."
+      ],
+      "summary": "Review manually whether external data becomes evaluated code, expressions, template source or a reflectively resolved name.",
+      "investigation": "Trace each evaluation, compilation, template-rendering or name-resolution site back to its inputs and decide whether any part is externally controlled.",
+      "verification": "Verify that values containing the interpreter's own syntax are treated as inert data or rejected, and that unknown selectors fail closed.",
+      "impact": "Impact depends on the evaluator's privileges and the data and operations reachable from it.",
+      "document": "references/controls/SANIT-CODE-001.md",
+      "fixtures": []
+    },
+    {
+      "id": "SANIT-RULE-SQL-002",
+      "revision": 1,
+      "domain": "sql",
+      "engine": "manual",
+      "languages": [
+        "any"
+      ],
+      "controls": [
+        "SANIT-SQL-001"
+      ],
+      "cwes": [
+        "CWE-89"
+      ],
+      "confidence": "low",
+      "applicability": "Any reviewed source language or template system where the sink and its surrounding framework conventions can be identified.",
+      "limitations": [
+        "Syntax alone cannot establish value provenance, framework defaults or interprocedural data flow; treat a match as a candidate until traced."
+      ],
+      "summary": "Text built from variable parts, by concatenation, interpolation or formatting, reaches a database query interface.",
+      "investigation": "Find the query sink, trace each variable part to its origin, and check whether the value travels through the driver's binding interface or a closed mapping to fixed fragments instead.",
+      "verification": "Run the query with normal text, an apostrophe and an absent value, and confirm the statement structure and results do not change.",
+      "impact": "Impact depends on reachability, database privileges and the data the query can touch.",
+      "document": "references/controls/SANIT-SQL-001.md",
+      "fixtures": []
+    },
+    {
+      "id": "SANIT-RULE-SHELL-002",
+      "revision": 1,
+      "domain": "shell",
+      "engine": "manual",
+      "languages": [
+        "any"
+      ],
+      "controls": [
+        "SANIT-SHELL-001"
+      ],
+      "cwes": [
+        "CWE-78"
+      ],
+      "confidence": "low",
+      "applicability": "Any reviewed source language or template system where the sink and its surrounding framework conventions can be identified.",
+      "limitations": [
+        "Syntax alone cannot establish value provenance, framework defaults or interprocedural data flow; treat a match as a candidate until traced."
+      ],
+      "summary": "Text built from variable parts reaches a command interpreter or a process launcher that parses a single command string.",
+      "investigation": "Find the launch sink, trace each variable part to its origin, and check whether a fixed executable with a separate argument list is used instead, with options constrained.",
+      "verification": "Run the operation with values containing spaces and shell punctuation and confirm one intended child process with exact arguments.",
+      "impact": "Impact depends on reachability, the account the process runs as and the host it can reach.",
+      "document": "references/controls/SANIT-SHELL-001.md",
+      "fixtures": []
+    },
+    {
+      "id": "SANIT-RULE-HTML-002",
+      "revision": 1,
+      "domain": "output-encoding",
+      "engine": "manual",
+      "languages": [
+        "any"
+      ],
+      "controls": [
+        "SANIT-HTML-001"
+      ],
+      "cwes": [
+        "CWE-79"
+      ],
+      "confidence": "low",
+      "applicability": "Any reviewed source language or template system where the sink and its surrounding framework conventions can be identified.",
+      "limitations": [
+        "Syntax alone cannot establish value provenance, framework defaults or interprocedural data flow; treat a match as a candidate until traced."
+      ],
+      "summary": "A nonliteral value is placed into markup output through a path that bypasses the context-aware encoding of the renderer.",
+      "investigation": "Find the output sink, trace the value to its origin, and check for contextual encoding, a text-only insertion path or a reviewed allowlist sanitizer.",
+      "verification": "Render markup-like input in the real browser context and confirm it appears as text unless policy allows formatting.",
+      "impact": "Impact depends on reachability, browser context and viewer privileges.",
+      "document": "references/controls/SANIT-HTML-001.md",
+      "fixtures": []
+    },
+    {
+      "id": "SANIT-RULE-PATH-002",
+      "revision": 1,
+      "domain": "file-handling",
+      "engine": "manual",
+      "languages": [
+        "any"
+      ],
+      "controls": [
+        "SANIT-PATH-001"
+      ],
+      "cwes": [
+        "CWE-22"
+      ],
+      "confidence": "low",
+      "summary": "Review untrusted path components that reach a file open, read, write or delete without containment.",
+      "investigation": "Trace each externally influenced name from its source to the filesystem operation and find where the canonical target is checked against the permitted base directory.",
+      "verification": "Verify with harmless fixtures that an absolute path, parent-directory segments and a symlink inside the base are rejected or stay contained at the open operation.",
+      "impact": "Impact depends on which files the process can read or modify outside the intended directory.",
+      "document": "references/controls/SANIT-PATH-001.md",
+      "applicability": "Any reviewed code that builds a filesystem location from input an actor can influence.",
+      "limitations": [
+        "Syntax alone cannot establish that the value is attacker-influenced or that the permitted base directory is the correct boundary."
+      ],
+      "fixtures": []
+    },
+    {
+      "id": "SANIT-RULE-DESER-002",
+      "revision": 1,
+      "domain": "deserialization",
+      "engine": "manual",
+      "languages": [
+        "any"
+      ],
+      "controls": [
+        "SANIT-DESER-001"
+      ],
+      "cwes": [
+        "CWE-502"
+      ],
+      "confidence": "low",
+      "summary": "Review decoding of untrusted bytes into application objects with an object-capable format or a caller-chosen type.",
+      "investigation": "Trace the source of each decoded payload, identify whether the decoder can instantiate arbitrary types or run code, and check for a fixed target type with validation.",
+      "verification": "Verify that a valid document decodes, and that an unknown type, extra field or oversized document is rejected without creating application objects or state changes.",
+      "impact": "Impact depends on the types the decoder can instantiate and the privileges of the process.",
+      "document": "references/controls/SANIT-DESER-001.md",
+      "applicability": "Any reviewed code that decodes data crossing a trust boundary into in-memory state.",
+      "limitations": [
+        "Syntax alone cannot establish whether the payload source is trusted or whether the decoder is configured to restrict types."
+      ],
+      "fixtures": []
+    },
+    {
+      "id": "SANIT-RULE-CRYPTO-002",
+      "revision": 1,
+      "domain": "cryptography",
+      "engine": "manual",
+      "languages": [
+        "any"
+      ],
+      "controls": [
+        "SANIT-CRYPTO-001"
+      ],
+      "cwes": [
+        "CWE-328"
+      ],
+      "confidence": "low",
+      "applicability": "Any reviewed code that computes a digest, signature, message authentication code or similar value that a trust or integrity decision relies on.",
+      "limitations": [
+        "Syntax alone cannot establish whether the value protects a trust decision or only serves as a non-security identifier; treat an algorithm match as a candidate until the role is traced."
+      ],
+      "summary": "A weak or legacy hash or checksum algorithm protects a value that a security decision depends on.",
+      "investigation": "Find where the digest is computed, identify which property it must provide (integrity, authenticity, password storage or only a non-security identifier) and whether an attacker can choose or predict the input.",
+      "verification": "Confirm the algorithm comes from the platform's vetted library and fits the needed property, check that existing stored values can migrate, and test that a tampered input is rejected.",
+      "impact": "Impact depends on what the digest protects and whether an attacker can forge or find a colliding input.",
+      "document": "references/controls/SANIT-CRYPTO-001.md",
+      "fixtures": []
+    },
+    {
+      "id": "SANIT-RULE-SECRET-003",
+      "revision": 1,
+      "domain": "secrets",
+      "engine": "manual",
+      "languages": [
+        "any"
+      ],
+      "controls": [
+        "SANIT-SECRET-001"
+      ],
+      "cwes": [
+        "CWE-798"
+      ],
+      "confidence": "low",
+      "applicability": "Any reviewed source, configuration or template where a name suggests a credential and a literal value is assigned or embedded.",
+      "limitations": [
+        "Syntax alone cannot establish whether a literal is a live credential, a placeholder or a test value; treat a match as a candidate until its purpose is confirmed."
+      ],
+      "summary": "A literal value that grants access is embedded in source or committed configuration instead of being supplied at runtime.",
+      "investigation": "Identify what the value authenticates to without copying it into findings, logs or reports, and check where it is committed, built into artifacts or shipped to clients.",
+      "verification": "Start the program with the credential injected and with it absent, confirm it fails closed when missing, and inspect logs and reports for redaction.",
+      "impact": "Impact depends on the access the credential grants, its scope and whether it has already been exposed.",
+      "document": "references/controls/SANIT-SECRET-001.md",
+      "fixtures": []
+    },
+    {
+      "id": "SANIT-RULE-TLS-004",
+      "revision": 1,
+      "domain": "tls",
+      "engine": "manual",
+      "languages": [
+        "any"
+      ],
+      "controls": [
+        "SANIT-TLS-001"
+      ],
+      "cwes": [
+        "CWE-295"
+      ],
+      "confidence": "low",
+      "applicability": "Any reviewed client, server or proxy code that opens an encrypted connection to a remote endpoint.",
+      "limitations": [
+        "Syntax alone cannot establish the effective transport configuration, whether a flag is reachable in production or whether the endpoint is remote."
+      ],
+      "summary": "Certificate or hostname verification is switched off or replaced by a check that accepts any peer.",
+      "investigation": "Trace the effective transport settings to the connection, find who controls any switch that disables verification, and confirm the trust store in use.",
+      "verification": "Verify with controlled test certificates that the intended host succeeds and an untrusted, expired or mismatched endpoint is rejected.",
+      "impact": "Impact depends on reachability and on the credentials or data the connection carries.",
+      "document": "references/controls/SANIT-TLS-001.md",
+      "fixtures": []
+    },
+    {
+      "id": "SANIT-RULE-REDIRECT-001",
+      "revision": 1,
+      "domain": "redirects",
+      "engine": "manual",
+      "languages": [
+        "any"
+      ],
+      "controls": [
+        "SANIT-REDIRECT-001"
+      ],
+      "cwes": [
+        "CWE-601"
+      ],
+      "confidence": "low",
+      "summary": "Review redirect or return-to targets taken from the request that can send a user to an untrusted site.",
+      "investigation": "Trace each redirect destination to its source. Find where it is parsed, compared with an allow-list from trusted configuration, and used, including scheme-relative, backslash and encoded forms.",
+      "verification": "Verify with harmless fixtures that a same-site path is honored while an external URL, a scheme-relative URL, a backslash form and a look-alike host fall back to the default destination.",
+      "impact": "Impact depends on what trust the origin carries, such as phishing credibility or leaking tokens carried in the redirect.",
+      "document": "references/controls/SANIT-REDIRECT-001.md",
+      "applicability": "Any reviewed code that redirects, or returns a user, to a location influenced by request data.",
+      "limitations": [
+        "Syntax alone cannot show that the destination is actor-controlled, or that a front proxy or framework layer already normalizes the target before the redirect."
+      ],
+      "fixtures": []
+    },
+    {
+      "id": "SANIT-RULE-XML-001",
+      "revision": 1,
+      "domain": "xml-processing",
+      "engine": "manual",
+      "languages": [
+        "any"
+      ],
+      "controls": [
+        "SANIT-XML-001"
+      ],
+      "cwes": [
+        "CWE-611",
+        "CWE-91"
+      ],
+      "confidence": "low",
+      "summary": "Review XML parsing of outside input for external entity resolution, and XML output built from external text.",
+      "investigation": "Find each parser that reads XML from outside the trust boundary and the options it is configured with. Find each place XML text is assembled from variable parts instead of a serializer.",
+      "verification": "Verify with harmless fixtures that internal, external and nested entity declarations are rejected or bounded, and that values with markup characters stay literal in the serialized output.",
+      "impact": "Impact depends on which files and internal addresses the parser can reach, and on how the output document is consumed.",
+      "document": "references/controls/SANIT-XML-001.md",
+      "applicability": "Any reviewed code that parses XML received from an actor, or writes XML containing values an actor can influence.",
+      "limitations": [
+        "Parser defaults differ between library versions, so confirm the effective configuration rather than assuming it.",
+        "Syntax alone cannot show that a document source is trusted."
+      ],
+      "fixtures": []
+    },
+    {
+      "id": "SANIT-RULE-QUERY-001",
+      "revision": 1,
+      "domain": "query-injection",
+      "engine": "manual",
+      "languages": [
+        "any"
+      ],
+      "controls": [
+        "SANIT-QUERY-001"
+      ],
+      "cwes": [
+        "CWE-943",
+        "CWE-90"
+      ],
+      "confidence": "low",
+      "summary": "Review external values that reach a non-SQL query language, such as document-store operators, directory filters or path queries.",
+      "investigation": "Trace each external value into the query interface. Note whether it fills a scalar position, whether its type is checked first, and whether it is bound or escaped for that grammar.",
+      "verification": "Verify with harmless fixtures that grammar metacharacters match as literal text and that an operator-shaped value is rejected where a scalar is expected.",
+      "impact": "Impact depends on the data the query can reach, for example authentication bypass or disclosure of other records.",
+      "document": "references/controls/SANIT-QUERY-001.md",
+      "applicability": "Any reviewed code that builds a document-store, directory or path query from input an actor can influence.",
+      "limitations": [
+        "Syntax alone cannot establish that the value is attacker-influenced or that an upstream layer already enforces its type."
+      ],
+      "fixtures": []
+    },
+    {
+      "id": "SANIT-RULE-BIND-001",
+      "revision": 1,
+      "domain": "object-binding",
+      "engine": "manual",
+      "languages": [
+        "any"
+      ],
+      "controls": [
+        "SANIT-BIND-001"
+      ],
+      "cwes": [
+        "CWE-915",
+        "CWE-1321"
+      ],
+      "confidence": "low",
+      "summary": "Review request bodies that are copied or merged into objects without an explicit field allow-list or a prototype-key guard.",
+      "investigation": "Trace each external structure to the model, record or merge that receives it. Find the allow-list of writable fields, the source of server-owned fields, and how merge keys that name a prototype are handled.",
+      "verification": "Verify with harmless fixtures that a server-owned field and an unknown field in an update leave the record unchanged, and that prototype-naming keys leave a fresh empty object without new attributes.",
+      "impact": "Impact depends on the fields exposed, for example privilege or ownership changes, and on what shared attributes a polluted prototype affects.",
+      "document": "references/controls/SANIT-BIND-001.md",
+      "applicability": "Any reviewed code that binds or merges external structured input into an object or record.",
+      "limitations": [
+        "Syntax alone cannot show which fields are server-owned or that an upstream layer already filters the body."
+      ],
+      "fixtures": []
+    },
+    {
+      "id": "SANIT-RULE-DATA-001",
+      "revision": 1,
+      "domain": "data-protection",
+      "engine": "manual",
+      "languages": [
+        "any"
+      ],
+      "controls": [
+        "SANIT-DATA-001"
+      ],
+      "cwes": [
+        "CWE-312"
+      ],
+      "confidence": "low",
+      "summary": "Review sensitive fields that are stored, cached, exported or backed up in readable form.",
+      "investigation": "Classify the sensitive fields the code keeps. Find every location that holds each one, including replicas, caches, exports and backups, and the protection applied at each.",
+      "verification": "Verify with harmless fixtures that the stored bytes of a test record in each location do not contain the raw value, and that the key is not kept beside the data.",
+      "impact": "Impact depends on the data class and on who can read the storage, for example through a leaked backup or an over-broad role.",
+      "document": "references/controls/SANIT-DATA-001.md",
+      "applicability": "Any reviewed code that persists or copies fields classified as sensitive.",
+      "limitations": [
+        "Syntax alone cannot establish that a field is sensitive or that storage is protected below the application, so the classification needs review."
+      ],
+      "fixtures": []
+    }
+  ]
+}

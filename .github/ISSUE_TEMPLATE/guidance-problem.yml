@@ -1,0 +1,42 @@
+name: Guidance problem
+description: An agent following Sanit did something wrong, or missed something.
+labels: [guidance]
+body:
+  - type: markdown
+    attributes:
+      value: Use a minimal synthetic example. Redact credentials, private source and absolute paths.
+  - type: input
+    id: version
+    attributes:
+      label: Sanit version or commit
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent and model
+      placeholder: e.g. Claude Code with Sonnet, Codex
+    validations:
+      required: true
+  - type: input
+    id: command
+    attributes:
+      label: Command or request
+      placeholder: e.g. /sanit detect changed
+  - type: textarea
+    id: expected
+    attributes:
+      label: Security property you expected
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: What the agent did
+    validations:
+      required: true
+  - type: input
+    id: control
+    attributes:
+      label: Control, playbook or rule involved, if known
+      placeholder: e.g. SANIT-SQL-001

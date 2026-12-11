@@ -1,0 +1,261 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Sanit registry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "controls",
+    "playbooks"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 2
+    },
+    "rules": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/rule"
+      }
+    },
+    "controls": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/control"
+      }
+    },
+    "playbooks": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/playbook"
+      }
+    }
+  },
+  "$defs": {
+    "rule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revision",
+        "domain",
+        "engine",
+        "languages",
+        "controls",
+        "cwes",
+        "confidence",
+        "applicability",
+        "limitations",
+        "fixtures",
+        "summary",
+        "investigation",
+        "verification",
+        "impact",
+        "document"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^SANIT-RULE-[A-Z0-9-]+-[0-9]{3}$",
+          "maxLength": 64
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "domain": {
+          "$ref": "#/$defs/slug"
+        },
+        "engine": {
+          "enum": [
+            "manual"
+          ]
+        },
+        "languages": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/slug"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "controls": {
+          "$ref": "#/$defs/controlRefs"
+        },
+        "cwes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^CWE-[1-9][0-9]*$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "confidence": {
+          "enum": [
+            "low",
+            "medium",
+            "high"
+          ]
+        },
+        "sources": {
+          "$ref": "#/$defs/sources"
+        },
+        "applicability": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512
+        },
+        "limitations": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "fixtures": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512
+        },
+        "investigation": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512
+        },
+        "verification": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512
+        },
+        "impact": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512
+        },
+        "document": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512
+        }
+      }
+    },
+    "controlId": {
+      "type": "string",
+      "maxLength": 64,
+      "pattern": "^SANIT-[A-Z][A-Z0-9]*(?:-[A-Z0-9]+)*-[0-9]{3}(?![\\s\\S])"
+    },
+    "slug": {
+      "type": "string",
+      "maxLength": 64,
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*(?![\\s\\S])"
+    },
+    "document": {
+      "type": "string",
+      "minLength": 1
+    },
+    "controlRefs": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/controlId"
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "url",
+          "retrieved"
+        ],
+        "properties": {
+          "url": {
+            "type": "string",
+            "pattern": "^https://[^/\\s?#]+[^\\s]*(?![\\s\\S])"
+          },
+          "retrieved": {
+            "type": "string",
+            "format": "date"
+          },
+          "version": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "control": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "domain",
+        "document",
+        "sources"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/controlId"
+        },
+        "domain": {
+          "$ref": "#/$defs/slug"
+        },
+        "document": {
+          "$ref": "#/$defs/document"
+        },
+        "sources": {
+          "$ref": "#/$defs/sources"
+        },
+        "cwes": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^CWE-[1-9][0-9]*(?![\\s\\S])"
+          }
+        }
+      }
+    },
+    "playbook": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "document",
+        "controls"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "aliases": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/slug"
+          }
+        },
+        "document": {
+          "$ref": "#/$defs/document"
+        },
+        "controls": {
+          "$ref": "#/$defs/controlRefs"
+        }
+      }
+    }
+  }
+}

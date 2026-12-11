@@ -1,0 +1,274 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Sanit detection report",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "scope": {
+      "enum": [
+        "paths",
+        "all",
+        "changed",
+        "staged",
+        "unknown"
+      ]
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/finding"
+      },
+      "maxItems": 128
+    },
+    "suppressions": {
+      "type": "array",
+      "maxItems": 128,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "rule_id",
+          "location"
+        ],
+        "properties": {
+          "rule_id": {
+            "type": "string"
+          },
+          "location": {
+            "$ref": "#/$defs/location"
+          }
+        }
+      }
+    },
+    "files": {
+      "type": "array",
+      "maxItems": 256,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path",
+          "status"
+        ],
+        "properties": {
+          "path": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source": {
+            "enum": [
+              "index",
+              "worktree"
+            ]
+          },
+          "status": {
+            "enum": [
+              "analyzed",
+              "partial",
+              "skipped",
+              "error"
+            ]
+          },
+          "reason": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "rules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "engine",
+          "status",
+          "control_ids"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "engine": {
+            "enum": [
+              "manual",
+              "python-ast",
+              "text-regex",
+              "ast-grep"
+            ]
+          },
+          "status": {
+            "$ref": "#/$defs/status"
+          },
+          "control_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "status": {
+      "enum": [
+        "completed",
+        "incomplete",
+        "error"
+      ]
+    }
+  },
+  "$defs": {
+    "location": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "source",
+        "line",
+        "column",
+        "end_line"
+      ],
+      "properties": {
+        "path": {
+          "type": "string"
+        },
+        "source": {
+          "enum": [
+            "index",
+            "worktree"
+          ]
+        },
+        "line": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "column": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "end_line": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "finding": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "location": {
+          "$ref": "#/$defs/location"
+        },
+        "rule_id": {
+          "type": "string",
+          "pattern": "^SANIT-RULE-[A-Z0-9-]+-[0-9]{3}$"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "control_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "candidate_cwes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "status": {
+          "enum": [
+            "candidate",
+            "confirmed",
+            "not-a-finding"
+          ]
+        },
+        "confidence": {
+          "enum": [
+            "low",
+            "medium",
+            "high"
+          ]
+        },
+        "severity": {
+          "enum": [
+            "undetermined",
+            "low",
+            "medium",
+            "high",
+            "critical"
+          ]
+        },
+        "severity_rationale": {
+          "type": "string"
+        },
+        "evidence": {
+          "type": "string"
+        },
+        "investigation": {
+          "type": "string"
+        },
+        "remediation": {
+          "type": "string"
+        },
+        "verification": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "location",
+        "rule_id",
+        "revision",
+        "control_ids",
+        "candidate_cwes",
+        "status",
+        "confidence",
+        "severity",
+        "severity_rationale",
+        "evidence",
+        "investigation",
+        "remediation",
+        "verification"
+      ]
+    },
+    "status": {
+      "enum": [
+        "completed",
+        "unavailable",
+        "unsupported-version",
+        "error",
+        "timeout",
+        "manual-review",
+        "not-applicable"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "scope",
+    "findings",
+    "suppressions",
+    "files",
+    "rules",
+    "limitations",
+    "status"
+  ]
+}

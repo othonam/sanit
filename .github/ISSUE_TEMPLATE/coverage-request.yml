@@ -1,0 +1,26 @@
+name: Coverage request
+description: Propose a new control, playbook or rule, or a CWE Sanit should cover.
+labels: [coverage]
+body:
+  - type: textarea
+    id: property
+    attributes:
+      label: Security property
+      description: What must hold, and when does it apply?
+    validations:
+      required: true
+  - type: input
+    id: cwe
+    attributes:
+      label: Candidate CWE
+      placeholder: e.g. CWE-918
+  - type: textarea
+    id: example
+    attributes:
+      label: Example
+      description: A short synthetic case where an agent gets this wrong today.
+  - type: input
+    id: sources
+    attributes:
+      label: Primary sources
+      description: MITRE entry, standard or specification.

@@ -1,0 +1,41 @@
+name: checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Repository checks (each must print nothing)
+        shell: bash
+        run: |
+          set -uo pipefail
+          out=$(
+            ( cd skills/sanit && grep -rnoE '\]\(([^)#: ]+)(#[^)]*)?\)' --include='*.md' . |
+              while IFS=: read -r f l m; do t=${m#']('}; t=${t%%')'*}; t=${t%%'#'*};
+              [ -e "$(dirname "$f")/$t" ] || echo "BROKEN skills/sanit/$f:$l $t"; done )
+            ( cd maintainer && grep -rnoE '\]\(([^)#: ]+)(#[^)]*)?\)' --include='*.md' . |
+              while IFS=: read -r f l m; do t=${m#']('}; t=${t%%')'*}; t=${t%%'#'*};
+              [ -e "$(dirname "$f")/$t" ] || echo "BROKEN maintainer/$f:$l $t"; done )
+            for f in skills/sanit/assets/registry.json maintainer/schemas/*.json; do jq empty "$f" 2>&1 || echo "INVALID $f"; done
+            for id in $(jq -r '.controls[].id' skills/sanit/assets/registry.json); do
+              [ -f "maintainer/controls/$id.md" ] || echo "NO NOTE $id"; done
+            jq -r '.rules[] | select((.languages==["any"]) or (.id=="SANIT-RULE-SECRET-002") | not) | "LANGUAGE " + .id' skills/sanit/assets/registry.json
+            grep -lE '## Review samples|Reviewed (20[0-9]{2}-|as design)|cwe\.mitre\.org' skills/sanit/references/controls/*.md | sed 's/^/MAINTAINER TEXT INSTALLED /'
+            find skills/sanit -type f ! -name '*.md' ! -name '*.json' | sed 's/^/NOT MARKDOWN OR JSON /'
+            if [ "${{ github.event_name }}" = pull_request ]; then
+              git diff --check "${{ github.event.pull_request.base.sha }}" HEAD
+            fi
+          )
+          if [ -n "$out" ]; then echo "$out"; exit 1; fi
+          echo "all checks passed"
