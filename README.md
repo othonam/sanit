@@ -6,10 +6,20 @@ and local detection.
 
 Version 0.1.0, the first public release. See the [changelog](CHANGELOG.md).
 
-## Try it on a feature
+## Install
+
+Run one of these from the target project.
+
+```sh
+# From skills.sh
+npx skills add othonam/sanit
+
+# With the Sanit installer
+npx sanit-cli install
+```
 
 Sanit is a directory of Markdown and data. It needs no build step and no
-runtime. From the target project, copy the skill for your agent.
+runtime, so you can also copy it by hand:
 
 ```sh
 # Codex
@@ -22,6 +32,8 @@ mkdir -p .claude/skills && cp -R /path/to/sanit/skills/sanit .claude/skills/
 Sanit follows the Agent Skills format, so other agents that load skills
 from a directory can use the same folder. Only `skills/sanit/` is installed;
 `maintainer/` holds sources, review samples and schemas for contributors.
+
+## Try it on a feature
 
 Start a session in the target project and give the skill a normal request.
 
@@ -62,6 +74,35 @@ request follows the default implementation workflow.
 After implementing a feature, run `detect changed`, investigate candidates
 in context, `fix` a confirmed finding, then `verify` its regression.
 
+### Examples
+
+The examples use Claude Code's `/sanit`; in Codex, write `$sanit` instead.
+A scope is `changed`, `staged`, explicit `all`, or one or more paths, and a
+CWE narrows it to one weakness.
+
+```text
+/sanit init                                   # propose SANIT.md, write only after approval
+/sanit detect changed                         # candidates in your working changes
+/sanit detect staged CWE-89                   # staged change, SQL injection only
+/sanit detect all                             # whole project, only when asked explicitly
+/sanit review src/documents/                  # does this code keep its security behaviour?
+/sanit threat document sharing                # trust boundaries of a feature
+/sanit explain CWE-639                        # the mechanism behind a weakness
+/sanit explain src/documents/search           # the security properties of this code
+/sanit verify changed                         # which security tests exist, which are missing
+/sanit fix CWE-89 in src/documents/search     # fix a confirmed finding, test first
+/sanit harden staged                          # a scoped defensive improvement
+```
+
+A typical round after a feature:
+
+```text
+/sanit detect changed
+/sanit verify the candidate in src/documents/search
+/sanit fix the confirmed finding in src/documents/search
+/sanit verify changed
+```
+
 ## Local detection
 
 `detect` selects a change with plain Git commands and reads it against the
@@ -86,9 +127,6 @@ a behavioural test settles it.
 Use the optional `SANIT.md` context to record decisions such as tenant
 membership, roles, and required security tests. Use `init` to propose it.
 The installed Markdown works without project hooks.
-
-Installation and command presentation were inspired
-by [Impeccable](https://github.com/pbakaus/impeccable).
 
 ## Contributing and security
 
