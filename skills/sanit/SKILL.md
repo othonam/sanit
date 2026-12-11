@@ -78,5 +78,6 @@ index bytes, for working changes use working bytes and relevant untracked files,
 and for explicit paths stay within those paths. The
 [detect workflow](references/commands/detect.md#select-the-scope-with-git)
 lists the Git commands for each scope. Offer a focused implementation
-plan for ordinary requests. Creating standing policy, changing repository
-instructions, and installing hooks require separate authorization.
+plan for ordinary requests. Never change Git configuration, agent
+instructions or tool settings; record project policy only through the
+`SANIT.md` that `init` proposes and the user approves.

@@ -27,8 +27,15 @@ For staged scope, read index bytes with git show :<path>, never the working file
 Use `all` only when the user wrote it. Treat an empty list as an empty
 selection. Without a Git worktree, accept only explicit paths and say why.
 Report the selected paths and any path left out, such as binary, generated
-or oversized files. Never print a secret value you encounter; report its
-location only.
+or oversized files.
+
+Selected files can hold live credentials. When a value looks like one, stop
+at its location: report the path, line, rule ID and the kind of credential
+it appears to be. Never print, quote, summarise, transform, hash or store the
+value, in part or in full, and never pass it to a tool, test, commit message
+or report. Do not open private secret stores, such as `.env` files other than
+committed templates, key files or credential directories, unless the user
+named that exact path; list them as skipped.
 
 ## Workflow
 

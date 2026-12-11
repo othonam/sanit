@@ -39,3 +39,8 @@ jobs:
           )
           if [ -n "$out" ]; then echo "$out"; exit 1; fi
           echo "all checks passed"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Installer tests
+        run: npm test

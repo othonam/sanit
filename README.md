@@ -20,6 +20,19 @@ npx skills add othonam/sanit
 npx sanit-cli install
 ```
 
+The installer finds the agents in the project (`.claude/` or `CLAUDE.md` for
+Claude Code; `.agents/`, `.codex/` or `AGENTS.md` for Codex) and copies the
+skill it ships with, so the version you install is the package version.
+It needs Node.js 18.17 or later, uses no network and runs nothing from your
+project.
+
+```sh
+npx sanit-cli install --dry-run              # show what it would write
+npx sanit-cli install --agent claude-code    # choose the agent
+npx sanit-cli install --agent codex --global # install for your user
+npx sanit-cli install --force                # replace an older copy
+```
+
 Sanit is a directory of Markdown and data. It needs no build step and no
 runtime, so you can also copy it by hand:
 

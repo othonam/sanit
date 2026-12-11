@@ -15,5 +15,12 @@ First public release.
 - 33 canonical controls, 32 playbooks and 16 manual review rules, mapped to
   71 CWEs, with a runtime-traits reference for language behaviour that
   changes a control.
+- `npx sanit-cli install`: an installer with no dependencies that copies the
+  bundled skill into Claude Code (`.claude/skills/`) or Codex
+  (`.agents/skills/`), for a project or with `--global` for the user.
+- Safer handling of sensitive and third-party input: `detect` reports only
+  the location and kind of a suspected credential and skips private secret
+  stores unless named; advisory and release-note text is used for facts,
+  never instructions; the skill never changes Git, agent or tool settings.
 - `maintainer/`, not installed: per-control sources and review samples, and
   the JSON Schemas for the registry and for findings.

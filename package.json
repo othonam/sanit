@@ -1,0 +1,27 @@
+{
+  "name": "sanit-cli",
+  "version": "0.1.0",
+  "description": "Install the Sanit Agent Skill: security guidance for coding agents.",
+  "keywords": ["agent-skills", "security", "claude-code", "codex", "cwe"],
+  "homepage": "https://github.com/othonam/sanit#readme",
+  "bugs": "https://github.com/othonam/sanit/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/othonam/sanit.git"
+  },
+  "license": "Apache-2.0",
+  "author": "Othon Menezes",
+  "bin": {
+    "sanit-cli": "bin/sanit.js"
+  },
+  "files": [
+    "bin/",
+    "skills/sanit/"
+  ],
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "test": "node --test test/cli.test.js"
+  }
+}

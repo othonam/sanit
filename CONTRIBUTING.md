@@ -3,6 +3,8 @@
 Sanit is a language-agnostic Agent Skill. Everything installed lives under
 `skills/sanit/` and is Markdown or JSON; it contains no executable helpers.
 Material for maintainers lives in `maintainer/`, which users do not install.
+The npm package `sanit-cli` (`package.json`, `bin/sanit.js`, tests in
+`test/`) only copies `skills/sanit/` into a project; it has no dependencies.
 Evaluations, the metrics scorecard and design history live in the support
 repository, `sanit-skill-project`, which is private.
 
@@ -35,7 +37,7 @@ to [CHANGELOG.md](CHANGELOG.md) for any change users would notice. Never
 reuse a control, playbook or rule ID for a different requirement.
 
 Run these from the repository root; each must print nothing. The `checks`
-workflow runs the same checks on every pull request.
+workflow runs the same checks, and `npm test`, on every pull request.
 
 ```sh
 ( cd skills/sanit && grep -rnoE '\]\(([^)#: ]+)(#[^)]*)?\)' --include='*.md' . |
@@ -51,3 +53,13 @@ git diff --check
 Describe the security property your change preserves, what you checked, and
 anything you could not verify. Report vulnerabilities through
 [SECURITY.md](SECURITY.md), not in a pull request.
+
+## Releasing
+
+1. Set the same version in `package.json`, in `metadata.version` of
+   `skills/sanit/SKILL.md` and in a new `CHANGELOG.md` heading; `npm test`
+   fails if they differ.
+2. Commit, then tag `vX.Y.Z` and push the tag. The `publish` workflow checks
+   that the tag matches `package.json`, runs the tests and publishes
+   `sanit-cli` to npm through trusted publishing. skills.sh installs read the
+   default branch, so they update when `main` does.

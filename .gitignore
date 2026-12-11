@@ -1,2 +1,14 @@
-.superpowers/
+# OS and editor files
 .DS_Store
+
+# Local agent tooling
+.superpowers/
+
+# npm
+node_modules/
+*.tgz
+npm-debug.log*
+
+# Secrets never belong here
+.env
+.env.*
