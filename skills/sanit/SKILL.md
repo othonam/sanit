@@ -8,6 +8,14 @@ metadata:
 
 # Sanit
 
+The security vocabulary for coding agents. Before the first edit, Sanit names
+who crosses the boundary, the security property the change must keep, and a
+test that can observe it; after the change, it checks that test. It works in
+any language: canonical controls state required behaviour, playbooks turn
+everyday tasks (login, search, file upload, webhooks, payments) into steps and
+cases to test, and eight commands (`init`, `detect`, `review`, `fix`,
+`harden`, `verify`, `explain`, `threat`) handle focused follow-up.
+
 Start with the user's feature request. Keep security work within its scope.
 Ordinary use requires only the Markdown shipped with this skill.
 
