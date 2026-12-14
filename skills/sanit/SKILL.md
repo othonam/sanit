@@ -3,7 +3,7 @@ name: sanit
 description: Use when planning, implementing, changing, or reviewing security-sensitive behavior, including protected resources, authorization, databases, APIs, and external input. Apply project policy before edits and verify the affected security property afterward.
 license: Apache-2.0
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Sanit

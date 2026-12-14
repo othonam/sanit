@@ -1,6 +1,6 @@
 {
   "name": "sanit-cli",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Install the Sanit Agent Skill: security guidance for coding agents.",
   "keywords": ["agent-skills", "security", "claude-code", "codex", "cwe"],
   "homepage": "https://github.com/othonam/sanit#readme",
