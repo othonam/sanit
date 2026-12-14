@@ -30,4 +30,4 @@ jobs:
           v=$(node -p "require('./package.json').version")
           [ "v$v" = "$GITHUB_REF_NAME" ] || { echo "tag $GITHUB_REF_NAME does not match package.json $v"; exit 1; }
       - run: npm test
-      - run: npm publish
+      - run: npm stage publish
