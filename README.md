@@ -8,7 +8,7 @@ and local detection.
 
 Official site: [sanit.sh](https://sanit.sh)
 
-Version 0.1.0, the first public release. See the [changelog](CHANGELOG.md).
+Version 0.1.1. See the [changelog](CHANGELOG.md).
 
 ## Install
 

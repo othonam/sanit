@@ -4,6 +4,18 @@ Sanit follows [Semantic Versioning](https://semver.org/). Control,
 playbook and rule IDs are stable: a release never reuses an ID for a
 different requirement.
 
+## 0.1.1 — 2026-12-14
+
+- `detect` reports a suspected credential by location and kind only, never
+  its value, and skips private secret stores such as `.env` files and key
+  directories unless the user names the exact path.
+- The skill never changes Git configuration, agent instructions or tool
+  settings; project policy is recorded only in a `SANIT.md` the user approves.
+- `SKILL.md` opens with a summary of what Sanit does, and the README and
+  `SKILL.md` link to the official site, https://sanit.sh.
+- Releases publish to npm from GitHub Actions with trusted publishing, after
+  checking that the tag matches the package version.
+
 ## 0.1.0 — 2026-12-11
 
 First public release.
