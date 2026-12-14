@@ -6,6 +6,8 @@ The security vocabulary for coding agents. Sanit is one Agent Skill with
 playbooks for ordinary feature work, eight commands for focused follow-up,
 and local detection.
 
+Official site: [sanit.sh](https://sanit.sh)
+
 Version 0.1.0, the first public release. See the [changelog](CHANGELOG.md).
 
 ## Install

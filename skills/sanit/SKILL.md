@@ -16,6 +16,8 @@ everyday tasks (login, search, file upload, webhooks, payments) into steps and
 cases to test, and eight commands (`init`, `detect`, `review`, `fix`,
 `harden`, `verify`, `explain`, `threat`) handle focused follow-up.
 
+Official site: https://sanit.sh
+
 Start with the user's feature request. Keep security work within its scope.
 Ordinary use requires only the Markdown shipped with this skill.
 
